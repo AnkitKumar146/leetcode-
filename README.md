@@ -11,6 +11,7 @@ My LeetCode solutions and DSA practice in Java
 | [0258-add-digits](https://github.com/AnkitKumar146/leetcode-/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/AnkitKumar146/leetcode-/tree/master/0268-missing-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/AnkitKumar146/leetcode-/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0507-perfect-number](https://github.com/AnkitKumar146/leetcode-/tree/master/0507-perfect-number) |
 | [0810-chalkboard-xor-game](https://github.com/AnkitKumar146/leetcode-/tree/master/0810-chalkboard-xor-game) |
 | [0877-stone-game](https://github.com/AnkitKumar146/leetcode-/tree/master/0877-stone-game) |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/AnkitKumar146/leetcode-/tree/master/1252-cells-with-odd-values-in-a-matrix) |
