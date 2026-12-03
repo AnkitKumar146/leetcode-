@@ -12,6 +12,7 @@ My LeetCode solutions and DSA practice in Java
 | [0268-missing-number](https://github.com/AnkitKumar146/leetcode-/tree/master/0268-missing-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/AnkitKumar146/leetcode-/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0507-perfect-number](https://github.com/AnkitKumar146/leetcode-/tree/master/0507-perfect-number) |
+| [0509-fibonacci-number](https://github.com/AnkitKumar146/leetcode-/tree/master/0509-fibonacci-number) |
 | [0810-chalkboard-xor-game](https://github.com/AnkitKumar146/leetcode-/tree/master/0810-chalkboard-xor-game) |
 | [0877-stone-game](https://github.com/AnkitKumar146/leetcode-/tree/master/0877-stone-game) |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/AnkitKumar146/leetcode-/tree/master/1252-cells-with-odd-values-in-a-matrix) |
@@ -29,6 +30,7 @@ My LeetCode solutions and DSA practice in Java
 | ------- |
 | [0022-generate-parentheses](https://github.com/AnkitKumar146/leetcode-/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/AnkitKumar146/leetcode-/tree/master/0032-longest-valid-parentheses) |
+| [0509-fibonacci-number](https://github.com/AnkitKumar146/leetcode-/tree/master/0509-fibonacci-number) |
 | [0678-valid-parenthesis-string](https://github.com/AnkitKumar146/leetcode-/tree/master/0678-valid-parenthesis-string) |
 | [0746-min-cost-climbing-stairs](https://github.com/AnkitKumar146/leetcode-/tree/master/0746-min-cost-climbing-stairs) |
 | [0877-stone-game](https://github.com/AnkitKumar146/leetcode-/tree/master/0877-stone-game) |
@@ -323,4 +325,12 @@ My LeetCode solutions and DSA practice in Java
 |  |
 | ------- |
 | [0877-stone-game](https://github.com/AnkitKumar146/leetcode-/tree/master/0877-stone-game) |
+## Recursion
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/AnkitKumar146/leetcode-/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/AnkitKumar146/leetcode-/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
