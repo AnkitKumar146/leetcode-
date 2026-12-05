@@ -6,6 +6,7 @@ My LeetCode solutions and DSA practice in Java
 ## Math
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/AnkitKumar146/leetcode-/tree/master/0070-climbing-stairs) |
 | [0168-excel-sheet-column-title](https://github.com/AnkitKumar146/leetcode-/tree/master/0168-excel-sheet-column-title) |
 | [0189-rotate-array](https://github.com/AnkitKumar146/leetcode-/tree/master/0189-rotate-array) |
 | [0258-add-digits](https://github.com/AnkitKumar146/leetcode-/tree/master/0258-add-digits) |
@@ -30,6 +31,7 @@ My LeetCode solutions and DSA practice in Java
 | ------- |
 | [0022-generate-parentheses](https://github.com/AnkitKumar146/leetcode-/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/AnkitKumar146/leetcode-/tree/master/0032-longest-valid-parentheses) |
+| [0070-climbing-stairs](https://github.com/AnkitKumar146/leetcode-/tree/master/0070-climbing-stairs) |
 | [0198-house-robber](https://github.com/AnkitKumar146/leetcode-/tree/master/0198-house-robber) |
 | [0509-fibonacci-number](https://github.com/AnkitKumar146/leetcode-/tree/master/0509-fibonacci-number) |
 | [0678-valid-parenthesis-string](https://github.com/AnkitKumar146/leetcode-/tree/master/0678-valid-parenthesis-string) |
@@ -334,5 +336,6 @@ My LeetCode solutions and DSA practice in Java
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/AnkitKumar146/leetcode-/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/AnkitKumar146/leetcode-/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
