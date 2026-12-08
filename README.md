@@ -31,6 +31,7 @@ My LeetCode solutions and DSA practice in Java
 | ------- |
 | [0022-generate-parentheses](https://github.com/AnkitKumar146/leetcode-/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/AnkitKumar146/leetcode-/tree/master/0032-longest-valid-parentheses) |
+| [0063-unique-paths-ii](https://github.com/AnkitKumar146/leetcode-/tree/master/0063-unique-paths-ii) |
 | [0070-climbing-stairs](https://github.com/AnkitKumar146/leetcode-/tree/master/0070-climbing-stairs) |
 | [0198-house-robber](https://github.com/AnkitKumar146/leetcode-/tree/master/0198-house-robber) |
 | [0509-fibonacci-number](https://github.com/AnkitKumar146/leetcode-/tree/master/0509-fibonacci-number) |
@@ -53,6 +54,7 @@ My LeetCode solutions and DSA practice in Java
 ## Array
 |  |
 | ------- |
+| [0063-unique-paths-ii](https://github.com/AnkitKumar146/leetcode-/tree/master/0063-unique-paths-ii) |
 | [0075-sort-colors](https://github.com/AnkitKumar146/leetcode-/tree/master/0075-sort-colors) |
 | [0137-single-number-ii](https://github.com/AnkitKumar146/leetcode-/tree/master/0137-single-number-ii) |
 | [0179-largest-number](https://github.com/AnkitKumar146/leetcode-/tree/master/0179-largest-number) |
@@ -247,6 +249,7 @@ My LeetCode solutions and DSA practice in Java
 ## Matrix
 |  |
 | ------- |
+| [0063-unique-paths-ii](https://github.com/AnkitKumar146/leetcode-/tree/master/0063-unique-paths-ii) |
 | [0733-flood-fill](https://github.com/AnkitKumar146/leetcode-/tree/master/0733-flood-fill) |
 | [0832-flipping-an-image](https://github.com/AnkitKumar146/leetcode-/tree/master/0832-flipping-an-image) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/AnkitKumar146/leetcode-/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
