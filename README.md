@@ -68,6 +68,7 @@ My LeetCode solutions and DSA practice in Java
 | [0219-contains-duplicate-ii](https://github.com/AnkitKumar146/leetcode-/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/AnkitKumar146/leetcode-/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/AnkitKumar146/leetcode-/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/AnkitKumar146/leetcode-/tree/master/0287-find-the-duplicate-number) |
 | [0414-third-maximum-number](https://github.com/AnkitKumar146/leetcode-/tree/master/0414-third-maximum-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/AnkitKumar146/leetcode-/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0540-single-element-in-a-sorted-array](https://github.com/AnkitKumar146/leetcode-/tree/master/0540-single-element-in-a-sorted-array) |
@@ -123,6 +124,7 @@ My LeetCode solutions and DSA practice in Java
 | ------- |
 | [0268-missing-number](https://github.com/AnkitKumar146/leetcode-/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/AnkitKumar146/leetcode-/tree/master/0278-first-bad-version) |
+| [0287-find-the-duplicate-number](https://github.com/AnkitKumar146/leetcode-/tree/master/0287-find-the-duplicate-number) |
 | [0367-valid-perfect-square](https://github.com/AnkitKumar146/leetcode-/tree/master/0367-valid-perfect-square) |
 | [0540-single-element-in-a-sorted-array](https://github.com/AnkitKumar146/leetcode-/tree/master/0540-single-element-in-a-sorted-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AnkitKumar146/leetcode-/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -266,6 +268,7 @@ My LeetCode solutions and DSA practice in Java
 | ------- |
 | [0137-single-number-ii](https://github.com/AnkitKumar146/leetcode-/tree/master/0137-single-number-ii) |
 | [0268-missing-number](https://github.com/AnkitKumar146/leetcode-/tree/master/0268-missing-number) |
+| [0287-find-the-duplicate-number](https://github.com/AnkitKumar146/leetcode-/tree/master/0287-find-the-duplicate-number) |
 | [0810-chalkboard-xor-game](https://github.com/AnkitKumar146/leetcode-/tree/master/0810-chalkboard-xor-game) |
 | [0832-flipping-an-image](https://github.com/AnkitKumar146/leetcode-/tree/master/0832-flipping-an-image) |
 | [1486-xor-operation-in-an-array](https://github.com/AnkitKumar146/leetcode-/tree/master/1486-xor-operation-in-an-array) |
@@ -300,6 +303,7 @@ My LeetCode solutions and DSA practice in Java
 | [0088-merge-sorted-array](https://github.com/AnkitKumar146/leetcode-/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/AnkitKumar146/leetcode-/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/AnkitKumar146/leetcode-/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/AnkitKumar146/leetcode-/tree/master/0287-find-the-duplicate-number) |
 | [0541-reverse-string-ii](https://github.com/AnkitKumar146/leetcode-/tree/master/0541-reverse-string-ii) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/AnkitKumar146/leetcode-/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0832-flipping-an-image](https://github.com/AnkitKumar146/leetcode-/tree/master/0832-flipping-an-image) |
@@ -359,4 +363,12 @@ My LeetCode solutions and DSA practice in Java
 |  |
 | ------- |
 | [0733-flood-fill](https://github.com/AnkitKumar146/leetcode-/tree/master/0733-flood-fill) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/AnkitKumar146/leetcode-/tree/master/0287-find-the-duplicate-number) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/AnkitKumar146/leetcode-/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
