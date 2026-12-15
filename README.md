@@ -128,6 +128,7 @@ My LeetCode solutions and DSA practice in Java
 | [0278-first-bad-version](https://github.com/AnkitKumar146/leetcode-/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/AnkitKumar146/leetcode-/tree/master/0287-find-the-duplicate-number) |
 | [0367-valid-perfect-square](https://github.com/AnkitKumar146/leetcode-/tree/master/0367-valid-perfect-square) |
+| [0374-guess-number-higher-or-lower](https://github.com/AnkitKumar146/leetcode-/tree/master/0374-guess-number-higher-or-lower) |
 | [0540-single-element-in-a-sorted-array](https://github.com/AnkitKumar146/leetcode-/tree/master/0540-single-element-in-a-sorted-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AnkitKumar146/leetcode-/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/AnkitKumar146/leetcode-/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -331,6 +332,7 @@ My LeetCode solutions and DSA practice in Java
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/AnkitKumar146/leetcode-/tree/master/0278-first-bad-version) |
+| [0374-guess-number-higher-or-lower](https://github.com/AnkitKumar146/leetcode-/tree/master/0374-guess-number-higher-or-lower) |
 ## Brainteaser
 |  |
 | ------- |
