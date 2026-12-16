@@ -15,6 +15,7 @@ My LeetCode solutions and DSA practice in Java
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/AnkitKumar146/leetcode-/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0507-perfect-number](https://github.com/AnkitKumar146/leetcode-/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/AnkitKumar146/leetcode-/tree/master/0509-fibonacci-number) |
+| [0633-sum-of-square-numbers](https://github.com/AnkitKumar146/leetcode-/tree/master/0633-sum-of-square-numbers) |
 | [0810-chalkboard-xor-game](https://github.com/AnkitKumar146/leetcode-/tree/master/0810-chalkboard-xor-game) |
 | [0877-stone-game](https://github.com/AnkitKumar146/leetcode-/tree/master/0877-stone-game) |
 | [1137-n-th-tribonacci-number](https://github.com/AnkitKumar146/leetcode-/tree/master/1137-n-th-tribonacci-number) |
@@ -130,6 +131,7 @@ My LeetCode solutions and DSA practice in Java
 | [0367-valid-perfect-square](https://github.com/AnkitKumar146/leetcode-/tree/master/0367-valid-perfect-square) |
 | [0374-guess-number-higher-or-lower](https://github.com/AnkitKumar146/leetcode-/tree/master/0374-guess-number-higher-or-lower) |
 | [0540-single-element-in-a-sorted-array](https://github.com/AnkitKumar146/leetcode-/tree/master/0540-single-element-in-a-sorted-array) |
+| [0633-sum-of-square-numbers](https://github.com/AnkitKumar146/leetcode-/tree/master/0633-sum-of-square-numbers) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AnkitKumar146/leetcode-/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/AnkitKumar146/leetcode-/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/AnkitKumar146/leetcode-/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -311,6 +313,7 @@ My LeetCode solutions and DSA practice in Java
 | [0287-find-the-duplicate-number](https://github.com/AnkitKumar146/leetcode-/tree/master/0287-find-the-duplicate-number) |
 | [0541-reverse-string-ii](https://github.com/AnkitKumar146/leetcode-/tree/master/0541-reverse-string-ii) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/AnkitKumar146/leetcode-/tree/master/0557-reverse-words-in-a-string-iii) |
+| [0633-sum-of-square-numbers](https://github.com/AnkitKumar146/leetcode-/tree/master/0633-sum-of-square-numbers) |
 | [0832-flipping-an-image](https://github.com/AnkitKumar146/leetcode-/tree/master/0832-flipping-an-image) |
 | [0922-sort-array-by-parity-ii](https://github.com/AnkitKumar146/leetcode-/tree/master/0922-sort-array-by-parity-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/AnkitKumar146/leetcode-/tree/master/0977-squares-of-a-sorted-array) |
