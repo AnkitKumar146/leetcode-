@@ -9,6 +9,7 @@ My LeetCode solutions and DSA practice in Java
 | [0070-climbing-stairs](https://github.com/AnkitKumar146/leetcode-/tree/master/0070-climbing-stairs) |
 | [0168-excel-sheet-column-title](https://github.com/AnkitKumar146/leetcode-/tree/master/0168-excel-sheet-column-title) |
 | [0189-rotate-array](https://github.com/AnkitKumar146/leetcode-/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/AnkitKumar146/leetcode-/tree/master/0202-happy-number) |
 | [0258-add-digits](https://github.com/AnkitKumar146/leetcode-/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/AnkitKumar146/leetcode-/tree/master/0268-missing-number) |
 | [0367-valid-perfect-square](https://github.com/AnkitKumar146/leetcode-/tree/master/0367-valid-perfect-square) |
@@ -113,6 +114,7 @@ My LeetCode solutions and DSA practice in Java
 ## Hash Table
 |  |
 | ------- |
+| [0202-happy-number](https://github.com/AnkitKumar146/leetcode-/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/AnkitKumar146/leetcode-/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/AnkitKumar146/leetcode-/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/AnkitKumar146/leetcode-/tree/master/0268-missing-number) |
@@ -317,6 +319,7 @@ My LeetCode solutions and DSA practice in Java
 | [0075-sort-colors](https://github.com/AnkitKumar146/leetcode-/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/AnkitKumar146/leetcode-/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/AnkitKumar146/leetcode-/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/AnkitKumar146/leetcode-/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/AnkitKumar146/leetcode-/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/AnkitKumar146/leetcode-/tree/master/0287-find-the-duplicate-number) |
 | [0541-reverse-string-ii](https://github.com/AnkitKumar146/leetcode-/tree/master/0541-reverse-string-ii) |
@@ -388,6 +391,7 @@ My LeetCode solutions and DSA practice in Java
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
+| [0202-happy-number](https://github.com/AnkitKumar146/leetcode-/tree/master/0202-happy-number) |
 | [0287-find-the-duplicate-number](https://github.com/AnkitKumar146/leetcode-/tree/master/0287-find-the-duplicate-number) |
 ## String Matching
 |  |
