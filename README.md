@@ -12,6 +12,7 @@ My LeetCode solutions and DSA practice in Java
 | [0202-happy-number](https://github.com/AnkitKumar146/leetcode-/tree/master/0202-happy-number) |
 | [0258-add-digits](https://github.com/AnkitKumar146/leetcode-/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/AnkitKumar146/leetcode-/tree/master/0263-ugly-number) |
+| [0264-ugly-number-ii](https://github.com/AnkitKumar146/leetcode-/tree/master/0264-ugly-number-ii) |
 | [0268-missing-number](https://github.com/AnkitKumar146/leetcode-/tree/master/0268-missing-number) |
 | [0367-valid-perfect-square](https://github.com/AnkitKumar146/leetcode-/tree/master/0367-valid-perfect-square) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/AnkitKumar146/leetcode-/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -39,6 +40,7 @@ My LeetCode solutions and DSA practice in Java
 | [0063-unique-paths-ii](https://github.com/AnkitKumar146/leetcode-/tree/master/0063-unique-paths-ii) |
 | [0070-climbing-stairs](https://github.com/AnkitKumar146/leetcode-/tree/master/0070-climbing-stairs) |
 | [0198-house-robber](https://github.com/AnkitKumar146/leetcode-/tree/master/0198-house-robber) |
+| [0264-ugly-number-ii](https://github.com/AnkitKumar146/leetcode-/tree/master/0264-ugly-number-ii) |
 | [0509-fibonacci-number](https://github.com/AnkitKumar146/leetcode-/tree/master/0509-fibonacci-number) |
 | [0678-valid-parenthesis-string](https://github.com/AnkitKumar146/leetcode-/tree/master/0678-valid-parenthesis-string) |
 | [0746-min-cost-climbing-stairs](https://github.com/AnkitKumar146/leetcode-/tree/master/0746-min-cost-climbing-stairs) |
@@ -118,6 +120,7 @@ My LeetCode solutions and DSA practice in Java
 | [0202-happy-number](https://github.com/AnkitKumar146/leetcode-/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/AnkitKumar146/leetcode-/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/AnkitKumar146/leetcode-/tree/master/0219-contains-duplicate-ii) |
+| [0264-ugly-number-ii](https://github.com/AnkitKumar146/leetcode-/tree/master/0264-ugly-number-ii) |
 | [0268-missing-number](https://github.com/AnkitKumar146/leetcode-/tree/master/0268-missing-number) |
 | [0645-set-mismatch](https://github.com/AnkitKumar146/leetcode-/tree/master/0645-set-mismatch) |
 | [1096-brace-expansion-ii](https://github.com/AnkitKumar146/leetcode-/tree/master/1096-brace-expansion-ii) |
@@ -297,6 +300,7 @@ My LeetCode solutions and DSA practice in Java
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0264-ugly-number-ii](https://github.com/AnkitKumar146/leetcode-/tree/master/0264-ugly-number-ii) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/AnkitKumar146/leetcode-/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/AnkitKumar146/leetcode-/tree/master/2333-minimum-sum-of-squared-difference) |
 ## Enumeration
