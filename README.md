@@ -19,6 +19,7 @@ My LeetCode solutions and DSA practice in Java
 | [0507-perfect-number](https://github.com/AnkitKumar146/leetcode-/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/AnkitKumar146/leetcode-/tree/master/0509-fibonacci-number) |
 | [0633-sum-of-square-numbers](https://github.com/AnkitKumar146/leetcode-/tree/master/0633-sum-of-square-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/AnkitKumar146/leetcode-/tree/master/0672-bulb-switcher-ii) |
 | [0810-chalkboard-xor-game](https://github.com/AnkitKumar146/leetcode-/tree/master/0810-chalkboard-xor-game) |
 | [0877-stone-game](https://github.com/AnkitKumar146/leetcode-/tree/master/0877-stone-game) |
 | [1137-n-th-tribonacci-number](https://github.com/AnkitKumar146/leetcode-/tree/master/1137-n-th-tribonacci-number) |
@@ -256,6 +257,7 @@ My LeetCode solutions and DSA practice in Java
 |  |
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/AnkitKumar146/leetcode-/tree/master/0301-remove-invalid-parentheses) |
+| [0672-bulb-switcher-ii](https://github.com/AnkitKumar146/leetcode-/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/AnkitKumar146/leetcode-/tree/master/0733-flood-fill) |
 | [1096-brace-expansion-ii](https://github.com/AnkitKumar146/leetcode-/tree/master/1096-brace-expansion-ii) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/AnkitKumar146/leetcode-/tree/master/3568-minimum-moves-to-clean-the-classroom) |
@@ -290,6 +292,7 @@ My LeetCode solutions and DSA practice in Java
 | [0268-missing-number](https://github.com/AnkitKumar146/leetcode-/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/AnkitKumar146/leetcode-/tree/master/0287-find-the-duplicate-number) |
 | [0645-set-mismatch](https://github.com/AnkitKumar146/leetcode-/tree/master/0645-set-mismatch) |
+| [0672-bulb-switcher-ii](https://github.com/AnkitKumar146/leetcode-/tree/master/0672-bulb-switcher-ii) |
 | [0810-chalkboard-xor-game](https://github.com/AnkitKumar146/leetcode-/tree/master/0810-chalkboard-xor-game) |
 | [0832-flipping-an-image](https://github.com/AnkitKumar146/leetcode-/tree/master/0832-flipping-an-image) |
 | [1486-xor-operation-in-an-array](https://github.com/AnkitKumar146/leetcode-/tree/master/1486-xor-operation-in-an-array) |
@@ -388,6 +391,7 @@ My LeetCode solutions and DSA practice in Java
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/AnkitKumar146/leetcode-/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/AnkitKumar146/leetcode-/tree/master/0733-flood-fill) |
 ## Pigeonhole Principle
 |  |
