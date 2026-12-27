@@ -27,6 +27,7 @@ My LeetCode solutions and DSA practice in Java
 | [1401-circle-and-rectangle-overlapping](https://github.com/AnkitKumar146/leetcode-/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1486-xor-operation-in-an-array](https://github.com/AnkitKumar146/leetcode-/tree/master/1486-xor-operation-in-an-array) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/AnkitKumar146/leetcode-/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
+| [2485-find-the-pivot-integer](https://github.com/AnkitKumar146/leetcode-/tree/master/2485-find-the-pivot-integer) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/AnkitKumar146/leetcode-/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [3360-stone-removal-game](https://github.com/AnkitKumar146/leetcode-/tree/master/3360-stone-removal-game) |
 | [3524-find-x-value-of-array-i](https://github.com/AnkitKumar146/leetcode-/tree/master/3524-find-x-value-of-array-i) |
@@ -60,6 +61,7 @@ My LeetCode solutions and DSA practice in Java
 |  |
 | ------- |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/AnkitKumar146/leetcode-/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
+| [2485-find-the-pivot-integer](https://github.com/AnkitKumar146/leetcode-/tree/master/2485-find-the-pivot-integer) |
 ## Array
 |  |
 | ------- |
