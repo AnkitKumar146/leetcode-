@@ -18,6 +18,7 @@ My LeetCode solutions and DSA practice in Java
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/AnkitKumar146/leetcode-/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0507-perfect-number](https://github.com/AnkitKumar146/leetcode-/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/AnkitKumar146/leetcode-/tree/master/0509-fibonacci-number) |
+| [0628-maximum-product-of-three-numbers](https://github.com/AnkitKumar146/leetcode-/tree/master/0628-maximum-product-of-three-numbers) |
 | [0633-sum-of-square-numbers](https://github.com/AnkitKumar146/leetcode-/tree/master/0633-sum-of-square-numbers) |
 | [0672-bulb-switcher-ii](https://github.com/AnkitKumar146/leetcode-/tree/master/0672-bulb-switcher-ii) |
 | [0810-chalkboard-xor-game](https://github.com/AnkitKumar146/leetcode-/tree/master/0810-chalkboard-xor-game) |
@@ -80,6 +81,7 @@ My LeetCode solutions and DSA practice in Java
 | [0414-third-maximum-number](https://github.com/AnkitKumar146/leetcode-/tree/master/0414-third-maximum-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/AnkitKumar146/leetcode-/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0540-single-element-in-a-sorted-array](https://github.com/AnkitKumar146/leetcode-/tree/master/0540-single-element-in-a-sorted-array) |
+| [0628-maximum-product-of-three-numbers](https://github.com/AnkitKumar146/leetcode-/tree/master/0628-maximum-product-of-three-numbers) |
 | [0645-set-mismatch](https://github.com/AnkitKumar146/leetcode-/tree/master/0645-set-mismatch) |
 | [0733-flood-fill](https://github.com/AnkitKumar146/leetcode-/tree/master/0733-flood-fill) |
 | [0746-min-cost-climbing-stairs](https://github.com/AnkitKumar146/leetcode-/tree/master/0746-min-cost-climbing-stairs) |
@@ -205,6 +207,7 @@ My LeetCode solutions and DSA practice in Java
 | [0217-contains-duplicate](https://github.com/AnkitKumar146/leetcode-/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/AnkitKumar146/leetcode-/tree/master/0268-missing-number) |
 | [0414-third-maximum-number](https://github.com/AnkitKumar146/leetcode-/tree/master/0414-third-maximum-number) |
+| [0628-maximum-product-of-three-numbers](https://github.com/AnkitKumar146/leetcode-/tree/master/0628-maximum-product-of-three-numbers) |
 | [0645-set-mismatch](https://github.com/AnkitKumar146/leetcode-/tree/master/0645-set-mismatch) |
 | [0922-sort-array-by-parity-ii](https://github.com/AnkitKumar146/leetcode-/tree/master/0922-sort-array-by-parity-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/AnkitKumar146/leetcode-/tree/master/0977-squares-of-a-sorted-array) |
