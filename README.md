@@ -42,6 +42,7 @@ My LeetCode solutions and DSA practice in Java
 | [0032-longest-valid-parentheses](https://github.com/AnkitKumar146/leetcode-/tree/master/0032-longest-valid-parentheses) |
 | [0063-unique-paths-ii](https://github.com/AnkitKumar146/leetcode-/tree/master/0063-unique-paths-ii) |
 | [0070-climbing-stairs](https://github.com/AnkitKumar146/leetcode-/tree/master/0070-climbing-stairs) |
+| [0152-maximum-product-subarray](https://github.com/AnkitKumar146/leetcode-/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/AnkitKumar146/leetcode-/tree/master/0198-house-robber) |
 | [0264-ugly-number-ii](https://github.com/AnkitKumar146/leetcode-/tree/master/0264-ugly-number-ii) |
 | [0509-fibonacci-number](https://github.com/AnkitKumar146/leetcode-/tree/master/0509-fibonacci-number) |
@@ -70,6 +71,7 @@ My LeetCode solutions and DSA practice in Java
 | [0075-sort-colors](https://github.com/AnkitKumar146/leetcode-/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/AnkitKumar146/leetcode-/tree/master/0088-merge-sorted-array) |
 | [0137-single-number-ii](https://github.com/AnkitKumar146/leetcode-/tree/master/0137-single-number-ii) |
+| [0152-maximum-product-subarray](https://github.com/AnkitKumar146/leetcode-/tree/master/0152-maximum-product-subarray) |
 | [0179-largest-number](https://github.com/AnkitKumar146/leetcode-/tree/master/0179-largest-number) |
 | [0189-rotate-array](https://github.com/AnkitKumar146/leetcode-/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/AnkitKumar146/leetcode-/tree/master/0198-house-robber) |
