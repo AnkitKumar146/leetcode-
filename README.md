@@ -41,6 +41,7 @@ My LeetCode solutions and DSA practice in Java
 | ------- |
 | [0022-generate-parentheses](https://github.com/AnkitKumar146/leetcode-/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/AnkitKumar146/leetcode-/tree/master/0032-longest-valid-parentheses) |
+| [0055-jump-game](https://github.com/AnkitKumar146/leetcode-/tree/master/0055-jump-game) |
 | [0063-unique-paths-ii](https://github.com/AnkitKumar146/leetcode-/tree/master/0063-unique-paths-ii) |
 | [0070-climbing-stairs](https://github.com/AnkitKumar146/leetcode-/tree/master/0070-climbing-stairs) |
 | [0152-maximum-product-subarray](https://github.com/AnkitKumar146/leetcode-/tree/master/0152-maximum-product-subarray) |
@@ -68,6 +69,7 @@ My LeetCode solutions and DSA practice in Java
 ## Array
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/AnkitKumar146/leetcode-/tree/master/0055-jump-game) |
 | [0063-unique-paths-ii](https://github.com/AnkitKumar146/leetcode-/tree/master/0063-unique-paths-ii) |
 | [0075-sort-colors](https://github.com/AnkitKumar146/leetcode-/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/AnkitKumar146/leetcode-/tree/master/0088-merge-sorted-array) |
@@ -191,6 +193,7 @@ My LeetCode solutions and DSA practice in Java
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/AnkitKumar146/leetcode-/tree/master/0055-jump-game) |
 | [0179-largest-number](https://github.com/AnkitKumar146/leetcode-/tree/master/0179-largest-number) |
 | [0678-valid-parenthesis-string](https://github.com/AnkitKumar146/leetcode-/tree/master/0678-valid-parenthesis-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/AnkitKumar146/leetcode-/tree/master/0921-minimum-add-to-make-parentheses-valid) |
